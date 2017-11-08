@@ -16,7 +16,7 @@
 
 1.4 Keluaran yang Diinginkan
 
-**2. Metode Penelitian**
+**2. [Metode Penelitian](https://github.com/bantenprov/portal/wiki/04-Metode-Penelitian)**
 
 2.1 Metode yang Digunakan
 
