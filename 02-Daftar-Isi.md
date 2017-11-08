@@ -6,7 +6,7 @@
 
 **Daftar Isi**
 
-**1. Pendahuluan**
+**1. [Pendahuluan](https://github.com/bantenprov/portal/wiki/03-Pendahuluan#11-latar-beakang)**
 
 1.1 Latar Belakang
 
