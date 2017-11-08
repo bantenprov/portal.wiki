@@ -58,4 +58,4 @@
 
 3.4 Hasil
 
-**4. Penutup**
+**4. [Penutup](https://github.com/bantenprov/portal/wiki/06-Penutup)**
