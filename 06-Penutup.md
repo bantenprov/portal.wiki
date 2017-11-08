@@ -1,0 +1,2 @@
+## 4. Penutup
+Dengan adanya pembuatan dari sistem informasi portal ini dapat membantu dalam mencari informasi atau laporan yang terdapat di pemerintahan Banten, sehingga masyarakat tidak bingung jika ingin mencari informasi atau laporan yang ada.
