@@ -30,7 +30,7 @@
 
 2.6 Model *E-Goverment*
 
-**3. Hasil dan Pembahasan**
+**3. [Hasil dan Pembahasan](https://github.com/bantenprov/portal/wiki/05-Hasil-dan-Pembahasan)**
 
 3.1 Perencanaan Aplikasi
 
