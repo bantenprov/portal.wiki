@@ -2,7 +2,7 @@
 
 **Cover**
 
-**Abstrak**
+**[Abstrak](https://github.com/bantenprov/portal/wiki/01--Abstrak)**
 
 **Daftar Isi**
 
